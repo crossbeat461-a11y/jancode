@@ -2,7 +2,8 @@
 
 Excel だけで JAN（EAN-13 / EAN-8）と UPC-A バーコードを一括作成するツールです。生成は PC 上で完結し、外部にデータを送りません。
 
-**買う（note・¥1,000）:** [note.com/ktech_dev/n/nf2fc9e3e7bc0](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
+**English — on sale at Buy Me a Coffee ($8):** [buymeacoffee.com/k_tech_studio/e/605204](https://buymeacoffee.com/k_tech_studio/e/605204)  
+**日本語で買う（note・¥1,000）:** [note.com/ktech_dev/n/nf2fc9e3e7bc0](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
 **見る（LP）:** [jancode-psi.vercel.app](https://jancode-psi.vercel.app/)
 
 [English](#english) | [日本語](#japanese)
@@ -49,7 +50,9 @@ Barcodes are generated inside Excel on your PC. This site does not collect your 
 
 **[note で購入 — ¥1,000](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)** · **[紹介ページ](https://jancode-psi.vercel.app/)**
 
-この GitHub は紹介サイト（LP）の置き場です。**Excel 本体はこのリポジトリに入っていません。** 購入後に note からダウンロードします。
+英語版は [Buy Me a Coffee で販売中](https://buymeacoffee.com/k_tech_studio/e/605204) です（$8）。
+
+この GitHub は紹介サイト（LP）の置き場です。**Excel 本体はこのリポジトリに入っていません。** 日本語は note、英語は Buy Me a Coffee から zip を受け取ります。
 
 ### 届くもの
 
@@ -85,7 +88,8 @@ images/ogp-main.jpg
 
 技術メモ: [k-tech-jancode-docs](https://github.com/crossbeat461-a11y/k-tech-jancode-docs)  
 Studio: [k-tech-lab.vercel.app](https://k-tech-lab.vercel.app/)  
-Support: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+英語版の購入: [Buy Me a Coffee（商品ページ）](https://buymeacoffee.com/k_tech_studio/e/605204)  
+寄付: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
 
 免責: 現状有姿です。利用は自己責任でお願いします。詳細は [LP](https://jancode-psi.vercel.app/) にもあります。
 

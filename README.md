@@ -16,9 +16,9 @@ Create scanner-ready EAN-13, EAN-8, and UPC-A barcodes in Excel. No web upload.
 
 **Terminology:** EAN-13 carries a GTIN-13, EAN-8 carries a GTIN-8, and UPC-A carries a GTIN-12. In Japan, EAN-13 and EAN-8 are commonly called JAN codes.
 
-**[Buy on note — ¥1,000](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)** · **[Landing page](https://jancode-psi.vercel.app/?lang=en)**
+**[Buy on Buy Me a Coffee — $8](https://buymeacoffee.com/k_tech_studio/e/605204)** · **[Landing page](https://jancode-psi.vercel.app/?lang=en)**
 
-This GitHub repo is the landing page only. The workbook is **not** in this repository. You get it from note after purchase.
+This GitHub repo is the landing page only. The workbook is **not** in this repository. English buyers get the zip from Buy Me a Coffee. Japanese buyers can still use [note (¥1,000)](https://note.com/ktech_dev/n/nf2fc9e3e7bc0). Windows Excel only. There is no setup support; the User Manual sheet is the guide.
 
 ### What you get
 

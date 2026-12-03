@@ -4,7 +4,8 @@ Excel だけで JAN（EAN-13 / EAN-8）と UPC-A バーコードを一括作成�
 
 **English Windows — Buy Me a Coffee ($8):** [buymeacoffee.com/k_tech_studio/e/605204](https://buymeacoffee.com/k_tech_studio/e/605204)  
 **English Mac — Buy Me a Coffee ($8):** [buymeacoffee.com/k_tech_studio/e/605228](https://buymeacoffee.com/k_tech_studio/e/605228)  
-**日本語で買う（note・¥1,000）:** [note.com/ktech_dev/n/nf2fc9e3e7bc0](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
+**日本語 Windows（note・¥1,000）:** [note.com/ktech_dev/n/nf2fc9e3e7bc0](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
+**日本語 Mac（note・¥1,000）:** [note.com/ktech_dev/n/n2de43b9c2950](https://note.com/ktech_dev/n/n2de43b9c2950)  
 **見る（LP）:** [jancode-psi.vercel.app](https://jancode-psi.vercel.app/)
 
 [English](#english) | [日本語](#japanese)
@@ -20,7 +21,7 @@ Create scanner-ready EAN-13, EAN-8, and UPC-A barcodes in Excel. No web upload.
 
 **[Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204)** · **[Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)** · **[Landing page](https://jancode-psi.vercel.app/?lang=en)**
 
-This GitHub repo is the landing page only. The workbook is **not** in this repository. English buyers get the zip from Buy Me a Coffee. Japanese buyers can still use [note (¥1,000)](https://note.com/ktech_dev/n/nf2fc9e3e7bc0). There is no setup support; the User Manual sheet is the guide.
+This GitHub repo is the landing page only. The workbook is **not** in this repository. English buyers get the zip from Buy Me a Coffee. Japanese buyers use [note Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) or [note Mac](https://note.com/ktech_dev/n/n2de43b9c2950) (¥1,000). There is no setup support; the User Manual sheet is the guide.
 
 - Windows extra: Excel 2016 or later. Includes UPC-A (12-digit).
 - Mac extra: Microsoft Excel for Mac. JAN / EAN-13 and EAN-8 only. No UPC-A.
@@ -52,7 +53,7 @@ Barcodes are generated inside Excel on your PC. This site does not collect your 
 
 スキャナが迷わない JAN / EAN / UPC-A バーコードを、Excel だけで一括作成します。
 
-**[note で購入 — ¥1,000](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)** · **[紹介ページ](https://jancode-psi.vercel.app/)**
+**[note Windows — ¥1,000](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)** · **[note Mac — ¥1,000](https://note.com/ktech_dev/n/n2de43b9c2950)** · **[紹介ページ](https://jancode-psi.vercel.app/)**
 
 英語 Windows 版は [Buy Me a Coffee で販売中](https://buymeacoffee.com/k_tech_studio/e/605204) です（$8）。  
 英語 Mac 版は [こちら](https://buymeacoffee.com/k_tech_studio/e/605228) です（$8）。
@@ -73,7 +74,7 @@ Barcodes are generated inside Excel on your PC. This site does not collect your 
 
 * Windows 10 / 11
 * Excel 2016 以降（32bit / 64bit）
-* **この Windows 向け案内の非対応:** Mac 版 Excel、iPad、スプレッドシート、LibreOffice。Mac は [英語 Mac 版](https://buymeacoffee.com/k_tech_studio/e/605228)。
+* **この Windows 向け案内の非対応:** Mac 版 Excel、iPad、スプレッドシート、LibreOffice。日本語 Mac は [note](https://note.com/ktech_dev/n/n2de43b9c2950)。英語 Mac は [BMC](https://buymeacoffee.com/k_tech_studio/e/605228)。
 
 ### プライバシー
 

@@ -19,7 +19,7 @@ Create scanner-ready EAN-13, EAN-8, and UPC-A barcodes in Excel. No web upload.
 
 **Terminology:** EAN-13 carries a GTIN-13, EAN-8 carries a GTIN-8, and UPC-A carries a GTIN-12. In Japan, EAN-13 and EAN-8 are commonly called JAN codes.
 
-**[Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204)** · **[Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)** · **[Landing page](https://jancode-psi.vercel.app/?lang=en)**
+**[Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204)** · **[Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)** · **[Japanese Mac — note](https://note.com/ktech_dev/n/n2de43b9c2950)** · **[Landing page](https://jancode-psi.vercel.app/?lang=en)**
 
 This GitHub repo is the landing page only. The workbook is **not** in this repository. English buyers get the zip from Buy Me a Coffee. Japanese buyers use [note Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) or [note Mac](https://note.com/ktech_dev/n/n2de43b9c2950) (¥1,000). There is no setup support; the User Manual sheet is the guide.
 
@@ -40,7 +40,7 @@ This GitHub repo is the landing page only. The workbook is **not** in this repos
 
 * Windows 10 / 11
 * Excel 2016 or later (32-bit and 64-bit)
-* **Not supported on this Windows extra:** Mac Excel, iPad, Google Sheets, LibreOffice. Mac buyers: use the [Mac extra](https://buymeacoffee.com/k_tech_studio/e/605228).
+* **Not supported on this Windows extra:** Mac Excel, iPad, Google Sheets, LibreOffice. English Mac: [BMC extra](https://buymeacoffee.com/k_tech_studio/e/605228). Japanese Mac: [note](https://note.com/ktech_dev/n/n2de43b9c2950).
 
 ### Privacy
 
@@ -96,6 +96,8 @@ images/ogp-main.jpg
 Studio: [k-tech-lab.vercel.app](https://k-tech-lab.vercel.app/)  
 英語 Windows: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio/e/605204)  
 英語 Mac: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio/e/605228)  
+日本語 Windows: [note](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
+日本語 Mac: [note](https://note.com/ktech_dev/n/n2de43b9c2950)  
 寄付: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
 
 免責: 現状有姿です。利用は自己責任でお願いします。詳細は [LP](https://jancode-psi.vercel.app/) にもあります。

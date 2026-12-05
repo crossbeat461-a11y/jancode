@@ -93,7 +93,7 @@ images/ogp-main.jpg
 ```
 
 技術メモ: [k-tech-jancode-docs](https://github.com/crossbeat461-a11y/k-tech-jancode-docs)  
-Studio: [k-tech-lab.vercel.app](https://k-tech-lab.vercel.app/)  
+Lab: [k-techlab.com](https://k-techlab.com/)  
 英語 Windows: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio/e/605204)  
 英語 Mac: [Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio/e/605228)  
 日本語 Windows: [note](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)  
@@ -102,4 +102,4 @@ Studio: [k-tech-lab.vercel.app](https://k-tech-lab.vercel.app/)
 
 免責: 現状有姿です。利用は自己責任でお願いします。詳細は [LP](https://jancode-psi.vercel.app/) にもあります。
 
-© K-Tech Studio
+© K-Tech Lab

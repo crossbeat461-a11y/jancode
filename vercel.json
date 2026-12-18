@@ -1,0 +1,12 @@
+{
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://k-techlab.com/jan/",
+      "permanent": true
+    }
+  ]
+}
